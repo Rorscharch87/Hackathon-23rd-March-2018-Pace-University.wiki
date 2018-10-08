@@ -1,3 +1,5 @@
+![](http://elab.nyc/lubin/sites/pace.edu.lubin/files/WFO/Images/entrepreneurship/lab/mobile6.JPEG)
+![](http://elab.nyc/lubin/sites/pace.edu.lubin/files/WFO/Images/entrepreneurship/lab/events/fall2018/MA4.jpg)
 ABOUT:
 • What is Pace Mobile App Design Contest?
 The Pace Mobile App Design Contest is based on the popular hackathon. Participants form teams to create a concept mobile application using any tool (e.g., Proto.io) or a scripting/programming language (e.g., HTML5) and demonstrate it to the audience and the judging panel. Prizes are awarded based on judges' expert opinion.
