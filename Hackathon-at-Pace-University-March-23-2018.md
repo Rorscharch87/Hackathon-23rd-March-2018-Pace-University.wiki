@@ -1,3 +1,4 @@
+
 ABOUT:
 Who can compete?
 Only Pace University students are allowed to participate in the hackathon (from 9:30 a.m. to 6:00 p.m). Registered participants will form teams of 2 to 4 students. All teams must be comprised of students from at least two different Schools or Colleges at Pace University (i.e. Lubin School of Business and Seidenberg School of Computer Science & Information Systems). At 6:00 p.m. each team will have 3 minutes to demonstrate their mobile application. To register to compete, please click here.
